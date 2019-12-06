@@ -1,5 +1,3 @@
 [[Home]]  
-[[Aims]]  
-[[Scope]]  
-[[Terminology]]  
+[[Aims, scope, terminology]]  
 [[Development of the standard]]  
