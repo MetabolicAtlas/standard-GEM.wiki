@@ -5,8 +5,8 @@ Implement the steps below locally:
 
 1. Use the GitHub API to find all repositories that have the topic `standard-GEM` and are not named `standard-GEM`
 1. For each repository found:
-- using GH raw, download the `.standard-GEM.md` file from the `master` and `develop` branches
-- for each, compare with the `standard-GEM` releases
+- using GH raw, download the `.standard-GEM.md` file from each release and the `develop` branch
+- for each downloaded file, compare with the `standard-GEM` releases
 - comparison should be done by diff, with the only differences being changes from `[ ]` to `[x]`. Other differences should be seen as not matching the standard.
 
 The output should be saved in a format that is easy to parse - useful when presenting the status on a website.  
