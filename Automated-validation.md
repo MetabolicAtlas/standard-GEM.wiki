@@ -1,6 +1,7 @@
 #### Implementation
-First, choose a workflow framework that makes the validation process easy to follow.  
-Then, implement the steps below locally, within the chosen workflow framework.
+First, choose a workflow framework that makes the validation process easy to follow. The options were [maestrowf](https://github.com/LLNL/maestrowf) and [Sake](https://github.com/tonyfischetti/sake), because [pyInvoke](http://www.pyinvoke.org/) looked dead. However, GitHub has [a way to create a dynamic matrix](https://github.blog/changelog/2020-04-15-github-actions-new-workflow-features/), so it is better to use this instead.  
+
+Implement the steps below locally:
 
 1. Use the GitHub API to find all repositories that are tagged with `standard-GEM` and not named `standard-GEM`
 1. For each repository found:
