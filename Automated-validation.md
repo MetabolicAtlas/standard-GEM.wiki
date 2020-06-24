@@ -3,7 +3,7 @@ First, choose a workflow framework that makes the validation process easy to fol
 
 Implement the steps below locally:
 
-1. Use the GitHub API to find all repositories that are tagged with `standard-GEM` and not named `standard-GEM`
+1. Use the GitHub API to find all repositories that have the topic `standard-GEM` and are not named `standard-GEM`
 1. For each repository found:
 - using GH raw, download the `.standard-GEM.md` file from the `master` and `develop` branches
 - for each, compare with the `standard-GEM` releases
