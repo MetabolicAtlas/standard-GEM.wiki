@@ -3,3 +3,4 @@
 [[Use case]]  
 [[Development of the standard]]  
 [[Automated validation]]  
+[[FAQ]]
