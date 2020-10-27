@@ -7,7 +7,7 @@ GEMs reconstructions done openly on GitHub.
 
 
 ## Terminology
-Based on the ISO guidelines, tweaked for easy understanding.  
+Based on the ISO guidelines and [RFC2119](https://tools.ietf.org/html/rfc2119), tweaked for easy understanding.  
 Requirements: must, must not  
 Recommendations: should, should not  
 Possibility and capability: can  
